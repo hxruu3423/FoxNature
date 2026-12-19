@@ -1,0 +1,24 @@
+/**
+ * @name Fox Nature
+ * @author Me/Katie
+ * @description Bane of my existance
+ * @version 1.0.1
+ */
+
+/* Background image */
+#app-mount {
+  background-image: url("https://raw.githubusercontent.com/hxruu3423/FoxNature/main/foxnature.jpg") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+
+/* Discord's status color variables */
+:root {
+  --status-positive: #ffad7a; /* Online */
+  --status-warning: #c5800a;  /* Idle */
+  --status-danger: #43557d;   /* Do Not Disturb */
+  --status-purple: #0f0061;   /* Streaming */
+  --status-grey: #005f88;     /* Offline / Invisible */
+}
