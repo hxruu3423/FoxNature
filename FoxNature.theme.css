@@ -1,0 +1,15 @@
+/**
+ * @name Fox Nature
+ * @author Katie
+ * @description Fox nature background
+ * @version 1.0.0
+ */
+
+body {
+  background: url("https://raw.githubusercontent.com/hxruu3423/FoxNature/main/foxnature.jpg")
+    center center / cover fixed no-repeat !important;
+}
+
+#app-mount {
+  background: transparent !important;
+}
